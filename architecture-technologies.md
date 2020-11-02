@@ -2,7 +2,7 @@ This project will be implemented with the following technologies:
 
 JavaScript for game logic,
 Anime.js for effects rendering,
-Browserify to bundle js files.
+webpack to bundle js files.
 In addition to the entry file, there will be two scripts involved in this project:
 
 board.js: this script will handle the logic for creating and updating the necessary Anime.js elements and rendering them to the DOM. This script will be responsible for keeping track of the player’s score.
