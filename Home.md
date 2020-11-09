@@ -2,7 +2,7 @@ Welcome to the osu wiki!
 
 # Osu Design Documents
 
-[Osu Live]
+[Osu Live](https://lisalamm22.github.io/ccr/
 
 + [Background](background)
 + [Functionality & MVP](mvp-list)
