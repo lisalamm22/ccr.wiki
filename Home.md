@@ -1,4 +1,4 @@
-Welcome to the osu wiki!
+Welcome to the CCR wiki!
 
 # Click Click Revolution Design Documents
 
