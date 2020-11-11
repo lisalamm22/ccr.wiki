@@ -1,8 +1,8 @@
 Welcome to the osu wiki!
 
-# Osu Design Documents
+# Click Click Revolution Design Documents
 
-[Osu Live](https://lisalamm22.github.io/ccr/)
+[CCR Live](https://lisalamm22.github.io/ccr/)
 
 + [Background](background)
 + [Functionality & MVP](mvp-list)
